@@ -30,3 +30,21 @@ models/
 .ipynb_checkpoints/
 
 *.bak
+
+# Frontend dependencies and build files
+node_modules/
+dist/
+build/
+
+# Local backups and temporary files
+README_original_backup.md
+*.balanced_backup
+
+# Frontend dependencies and build files
+node_modules/
+dist/
+build/
+
+# Local backups and temporary files
+README_original_backup.md
+*.balanced_backup
